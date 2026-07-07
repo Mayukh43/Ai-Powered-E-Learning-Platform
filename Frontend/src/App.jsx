@@ -27,6 +27,7 @@ import ViewSubmissions from "./components/ViewSubmissions";
 import QuizResults from "./components/QuizResult";
 import AITutor from "./components/AITutor";
 import Cart from "./components/Cart";
+import Receipt from "./components/Receipt";
 
 
 
@@ -58,6 +59,8 @@ const App = () => {
         <Route path="/quiz-results/:courseId" element={<QuizResults />}></Route>
         <Route path="/ai-tutor" element={<AITutor />}></Route>
         <Route path="/cart" element={<Cart />}></Route>
+        <Route path="/receipt" element={<Receipt />}></Route>
+
         
       </Routes>
 

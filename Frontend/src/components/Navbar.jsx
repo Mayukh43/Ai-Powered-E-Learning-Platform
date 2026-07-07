@@ -131,13 +131,26 @@ const Navbar = () => {
               </Link>
             </li>
 
+            {/* Receipt Button */}
+            <li>
+              <Link
+                to="/receipt"
+                style={styles.link}
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+              >
+                Receipt
+              </Link>
+            </li>
+
             <li>
               <button
                 style={styles.logoutBtn}
                 onClick={handleLogout}
                 onMouseEnter={(e) => {
                   e.target.style.background = "rgba(239, 68, 68, 0.2)";
-                  e.target.style.boxShadow = "0 0 10px rgba(239, 68, 68, 0.2)";
+                  e.target.style.boxShadow =
+                    "0 0 10px rgba(239, 68, 68, 0.2)";
                 }}
                 onMouseLeave={(e) => {
                   e.target.style.background = "rgba(239, 68, 68, 0.1)";
